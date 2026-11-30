@@ -1,6 +1,12 @@
 {
-  "checked_at_utc": "2026-11-29T14:09:51+00:00",
-  "automatic_updates": [],
+  "checked_at_utc": "2026-11-30T16:49:22+00:00",
+  "automatic_updates": [
+    {
+      "id": "streamingcommunity",
+      "previous": "https://streamingcommunityz.mov/",
+      "new": "https://streamingcommunityz.racing/"
+    }
+  ],
   "needs_review": [],
   "results": [
     {
@@ -29,9 +35,15 @@
       "checked_url": "https://streamingcommunityz.mov/",
       "status": "ok",
       "http_code": 200,
-      "decision": "unchanged",
-      "suggested_url": null,
-      "redirects": []
+      "decision": "auto_approved_redirect",
+      "suggested_url": "https://streamingcommunityz.racing/",
+      "redirects": [
+        {
+          "from": "https://streamingcommunityz.mov/",
+          "to": "https://streamingcommunityz.racing/",
+          "status": 301
+        }
+      ]
     }
   ]
 }
