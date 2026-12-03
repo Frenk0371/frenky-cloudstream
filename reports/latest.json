@@ -1,68 +1,47 @@
 {
-  "checked_at_utc": "2026-12-01T23:44:53+00:00",
+  "checked_at_utc": "2026-12-03T04:52:55+00:00",
   "automatic_updates": [
     {
-      "id": "guardaserie",
-      "previous": "https://guardaseriex.help/",
-      "new": "https://guardaseriex.bid/"
-    }
-  ],
-  "needs_review": [
-    {
       "id": "eurostream",
-      "name": "Eurostream",
-      "checked_url": "https://eurostream.beer/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
-    },
-    {
-      "id": "streamingcommunity",
-      "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.racing/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
+      "previous": "https://eurostream.beer/",
+      "new": "https://eurostream.site/"
     }
   ],
+  "needs_review": [],
   "results": [
     {
       "id": "eurostream",
       "name": "Eurostream",
       "checked_url": "https://eurostream.beer/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
-    },
-    {
-      "id": "guardaserie",
-      "name": "GuardaSerie",
-      "checked_url": "https://guardaseriex.help/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://guardaseriex.bid/",
+      "suggested_url": "https://eurostream.site/",
       "redirects": [
         {
-          "from": "https://guardaseriex.help/",
-          "to": "https://guardaseriex.bid/",
+          "from": "https://eurostream.beer/",
+          "to": "https://eurostream.site/",
           "status": 301
         }
       ]
     },
     {
+      "id": "guardaserie",
+      "name": "GuardaSerie",
+      "checked_url": "https://guardaseriex.bid/",
+      "status": "ok",
+      "http_code": 200,
+      "decision": "unchanged",
+      "suggested_url": null,
+      "redirects": []
+    },
+    {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "checked_url": "https://streamingcommunityz.racing/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
+      "status": "ok",
+      "http_code": 200,
+      "decision": "unchanged",
       "suggested_url": null,
       "redirects": []
     }
