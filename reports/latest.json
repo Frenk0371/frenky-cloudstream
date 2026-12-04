@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-03T04:52:55+00:00",
+  "checked_at_utc": "2026-12-04T05:52:46+00:00",
   "automatic_updates": [
     {
       "id": "eurostream",
-      "previous": "https://eurostream.beer/",
-      "new": "https://eurostream.site/"
+      "previous": "https://eurostream.site/",
+      "new": "https://eurostream.buzz/"
     }
   ],
   "needs_review": [],
@@ -12,15 +12,15 @@
     {
       "id": "eurostream",
       "name": "Eurostream",
-      "checked_url": "https://eurostream.beer/",
+      "checked_url": "https://eurostream.site/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://eurostream.site/",
+      "suggested_url": "https://eurostream.buzz/",
       "redirects": [
         {
-          "from": "https://eurostream.beer/",
-          "to": "https://eurostream.site/",
+          "from": "https://eurostream.site/",
+          "to": "https://eurostream.buzz/",
           "status": 301
         }
       ]
