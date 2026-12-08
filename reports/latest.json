@@ -1,7 +1,30 @@
 {
-  "checked_at_utc": "2026-12-07T16:54:43+00:00",
-  "automatic_updates": [],
-  "needs_review": [],
+  "checked_at_utc": "2026-12-08T16:36:21+00:00",
+  "automatic_updates": [
+    {
+      "id": "streamingcommunity",
+      "previous": "https://streamingcommunityz.racing/",
+      "new": "https://streamingcommunityz.place/"
+    }
+  ],
+  "needs_review": [
+    {
+      "id": "guardaserie",
+      "name": "GuardaSerie",
+      "checked_url": "https://guardaseriex.bid/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": [
+        {
+          "from": "https://guardaseriex.bid/",
+          "to": "https://guardaseriex.blog/",
+          "status": 301
+        }
+      ]
+    }
+  ],
   "results": [
     {
       "id": "eurostream",
@@ -17,11 +40,17 @@
       "id": "guardaserie",
       "name": "GuardaSerie",
       "checked_url": "https://guardaseriex.bid/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "unchanged",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
       "suggested_url": null,
-      "redirects": []
+      "redirects": [
+        {
+          "from": "https://guardaseriex.bid/",
+          "to": "https://guardaseriex.blog/",
+          "status": 301
+        }
+      ]
     },
     {
       "id": "streamingcommunity",
@@ -29,9 +58,15 @@
       "checked_url": "https://streamingcommunityz.racing/",
       "status": "ok",
       "http_code": 200,
-      "decision": "unchanged",
-      "suggested_url": null,
-      "redirects": []
+      "decision": "auto_approved_redirect",
+      "suggested_url": "https://streamingcommunityz.place/",
+      "redirects": [
+        {
+          "from": "https://streamingcommunityz.racing/",
+          "to": "https://streamingcommunityz.place/",
+          "status": 301
+        }
+      ]
     }
   ]
 }
