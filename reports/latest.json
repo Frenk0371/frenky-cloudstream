@@ -1,32 +1,14 @@
 {
-  "checked_at_utc": "2026-12-10T20:46:38+00:00",
+  "checked_at_utc": "2026-12-11T21:54:17+00:00",
   "automatic_updates": [],
   "needs_review": [
-    {
-      "id": "guardaserie",
-      "name": "GuardaSerie",
-      "checked_url": "https://guardaseriex.bid/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": [
-        {
-          "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.blog/",
-          "status": 301
-        }
-      ]
-    }
-  ],
-  "results": [
     {
       "id": "eurostream",
       "name": "Eurostream",
       "checked_url": "https://eurostream.buzz/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "unchanged",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
       "suggested_url": null,
       "redirects": []
     },
@@ -50,9 +32,47 @@
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "checked_url": "https://streamingcommunityz.place/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "unchanged",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
+    }
+  ],
+  "results": [
+    {
+      "id": "eurostream",
+      "name": "Eurostream",
+      "checked_url": "https://eurostream.buzz/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
+    },
+    {
+      "id": "guardaserie",
+      "name": "GuardaSerie",
+      "checked_url": "https://guardaseriex.bid/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": [
+        {
+          "from": "https://guardaseriex.bid/",
+          "to": "https://guardaseriex.blog/",
+          "status": 301
+        }
+      ]
+    },
+    {
+      "id": "streamingcommunity",
+      "name": "StreamingCommunity",
+      "checked_url": "https://streamingcommunityz.place/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
       "suggested_url": null,
       "redirects": []
     }
