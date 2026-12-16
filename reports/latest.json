@@ -1,6 +1,12 @@
 {
-  "checked_at_utc": "2026-12-16T01:04:52+00:00",
-  "automatic_updates": [],
+  "checked_at_utc": "2026-12-16T15:55:48+00:00",
+  "automatic_updates": [
+    {
+      "id": "streamingcommunity",
+      "previous": "https://streamingcommunityz.place/",
+      "new": "https://streamingcommunityz.meme/"
+    }
+  ],
   "needs_review": [
     {
       "id": "guardaserie",
@@ -17,16 +23,6 @@
           "status": 301
         }
       ]
-    },
-    {
-      "id": "streamingcommunity",
-      "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.place/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
     }
   ],
   "results": [
@@ -60,11 +56,17 @@
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "checked_url": "https://streamingcommunityz.place/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
+      "status": "ok",
+      "http_code": 200,
+      "decision": "auto_approved_redirect",
+      "suggested_url": "https://streamingcommunityz.meme/",
+      "redirects": [
+        {
+          "from": "https://streamingcommunityz.place/",
+          "to": "https://streamingcommunityz.meme/",
+          "status": 301
+        }
+      ]
     }
   ]
 }
