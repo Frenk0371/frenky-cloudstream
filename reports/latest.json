@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-16T15:55:48+00:00",
+  "checked_at_utc": "2026-12-17T11:37:58+00:00",
   "automatic_updates": [
     {
       "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.place/",
-      "new": "https://streamingcommunityz.meme/"
+      "previous": "https://streamingcommunityz.meme/",
+      "new": "https://streamingcommunityz.eat/"
     }
   ],
   "needs_review": [
@@ -55,15 +55,15 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.place/",
+      "checked_url": "https://streamingcommunityz.meme/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.meme/",
+      "suggested_url": "https://streamingcommunityz.eat/",
       "redirects": [
         {
-          "from": "https://streamingcommunityz.place/",
-          "to": "https://streamingcommunityz.meme/",
+          "from": "https://streamingcommunityz.meme/",
+          "to": "https://streamingcommunityz.eat/",
           "status": 301
         }
       ]
