@@ -1,38 +1,14 @@
 {
-  "checked_at_utc": "2026-12-17T11:37:58+00:00",
-  "automatic_updates": [
-    {
-      "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.meme/",
-      "new": "https://streamingcommunityz.eat/"
-    }
-  ],
+  "checked_at_utc": "2026-12-18T11:13:57+00:00",
+  "automatic_updates": [],
   "needs_review": [
-    {
-      "id": "guardaserie",
-      "name": "GuardaSerie",
-      "checked_url": "https://guardaseriex.bid/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": [
-        {
-          "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.my/",
-          "status": 301
-        }
-      ]
-    }
-  ],
-  "results": [
     {
       "id": "eurostream",
       "name": "Eurostream",
       "checked_url": "https://eurostream.buzz/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "unchanged",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
       "suggested_url": null,
       "redirects": []
     },
@@ -55,18 +31,50 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.meme/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.eat/",
+      "checked_url": "https://streamingcommunityz.eat/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
+    }
+  ],
+  "results": [
+    {
+      "id": "eurostream",
+      "name": "Eurostream",
+      "checked_url": "https://eurostream.buzz/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
+    },
+    {
+      "id": "guardaserie",
+      "name": "GuardaSerie",
+      "checked_url": "https://guardaseriex.bid/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
       "redirects": [
         {
-          "from": "https://streamingcommunityz.meme/",
-          "to": "https://streamingcommunityz.eat/",
+          "from": "https://guardaseriex.bid/",
+          "to": "https://guardaseriex.my/",
           "status": 301
         }
       ]
+    },
+    {
+      "id": "streamingcommunity",
+      "name": "StreamingCommunity",
+      "checked_url": "https://streamingcommunityz.eat/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
     }
   ]
 }
