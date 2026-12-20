@@ -1,17 +1,13 @@
 {
-  "checked_at_utc": "2026-12-19T10:42:24+00:00",
-  "automatic_updates": [],
-  "needs_review": [
+  "checked_at_utc": "2026-12-20T10:45:30+00:00",
+  "automatic_updates": [
     {
-      "id": "eurostream",
-      "name": "Eurostream",
-      "checked_url": "https://eurostream.buzz/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
-    },
+      "id": "streamingcommunity",
+      "previous": "https://streamingcommunityz.eat/",
+      "new": "https://streamingcommunityz.here/"
+    }
+  ],
+  "needs_review": [
     {
       "id": "guardaserie",
       "name": "GuardaSerie",
@@ -27,16 +23,6 @@
           "status": 301
         }
       ]
-    },
-    {
-      "id": "streamingcommunity",
-      "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.eat/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
     }
   ],
   "results": [
@@ -44,9 +30,9 @@
       "id": "eurostream",
       "name": "Eurostream",
       "checked_url": "https://eurostream.buzz/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
+      "status": "ok",
+      "http_code": 200,
+      "decision": "unchanged",
       "suggested_url": null,
       "redirects": []
     },
@@ -70,11 +56,17 @@
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "checked_url": "https://streamingcommunityz.eat/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
+      "status": "ok",
+      "http_code": 200,
+      "decision": "auto_approved_redirect",
+      "suggested_url": "https://streamingcommunityz.here/",
+      "redirects": [
+        {
+          "from": "https://streamingcommunityz.eat/",
+          "to": "https://streamingcommunityz.here/",
+          "status": 301
+        }
+      ]
     }
   ]
 }
