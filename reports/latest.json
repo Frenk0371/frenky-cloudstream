@@ -1,12 +1,6 @@
 {
-  "checked_at_utc": "2026-12-20T10:45:30+00:00",
-  "automatic_updates": [
-    {
-      "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.eat/",
-      "new": "https://streamingcommunityz.here/"
-    }
-  ],
+  "checked_at_utc": "2026-12-21T12:53:50+00:00",
+  "automatic_updates": [],
   "needs_review": [
     {
       "id": "guardaserie",
@@ -55,18 +49,12 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.eat/",
+      "checked_url": "https://streamingcommunityz.here/",
       "status": "ok",
       "http_code": 200,
-      "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.here/",
-      "redirects": [
-        {
-          "from": "https://streamingcommunityz.eat/",
-          "to": "https://streamingcommunityz.here/",
-          "status": 301
-        }
-      ]
+      "decision": "unchanged",
+      "suggested_url": null,
+      "redirects": []
     }
   ]
 }
