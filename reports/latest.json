@@ -1,6 +1,12 @@
 {
-  "checked_at_utc": "2026-12-21T12:53:50+00:00",
-  "automatic_updates": [],
+  "checked_at_utc": "2026-12-22T12:37:08+00:00",
+  "automatic_updates": [
+    {
+      "id": "streamingcommunity",
+      "previous": "https://streamingcommunityz.here/",
+      "new": "https://streamingcommunityz.gratis/"
+    }
+  ],
   "needs_review": [
     {
       "id": "guardaserie",
@@ -13,7 +19,7 @@
       "redirects": [
         {
           "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.my/",
+          "to": "https://guardaseriex.fun/",
           "status": 301
         }
       ]
@@ -41,7 +47,7 @@
       "redirects": [
         {
           "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.my/",
+          "to": "https://guardaseriex.fun/",
           "status": 301
         }
       ]
@@ -52,9 +58,15 @@
       "checked_url": "https://streamingcommunityz.here/",
       "status": "ok",
       "http_code": 200,
-      "decision": "unchanged",
-      "suggested_url": null,
-      "redirects": []
+      "decision": "auto_approved_redirect",
+      "suggested_url": "https://streamingcommunityz.gratis/",
+      "redirects": [
+        {
+          "from": "https://streamingcommunityz.here/",
+          "to": "https://streamingcommunityz.gratis/",
+          "status": 301
+        }
+      ]
     }
   ]
 }

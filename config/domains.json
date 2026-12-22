@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T10:45:30+00:00",
+  "updated_at": "2026-12-22T12:37:08+00:00",
   "sources": [
     {
       "id": "eurostream",
@@ -22,7 +22,7 @@
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "original_url": "https://streamingcommunityz.rip/",
-      "current_url": "https://streamingcommunityz.here/",
+      "current_url": "https://streamingcommunityz.gratis/",
       "manual_aliases": []
     }
   ]
