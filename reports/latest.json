@@ -1,12 +1,6 @@
 {
-  "checked_at_utc": "2026-12-22T12:37:08+00:00",
-  "automatic_updates": [
-    {
-      "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.here/",
-      "new": "https://streamingcommunityz.gratis/"
-    }
-  ],
+  "checked_at_utc": "2026-12-23T12:13:57+00:00",
+  "automatic_updates": [],
   "needs_review": [
     {
       "id": "guardaserie",
@@ -23,6 +17,16 @@
           "status": 301
         }
       ]
+    },
+    {
+      "id": "streamingcommunity",
+      "name": "StreamingCommunity",
+      "checked_url": "https://streamingcommunityz.gratis/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
     }
   ],
   "results": [
@@ -55,18 +59,12 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.here/",
-      "status": "ok",
-      "http_code": 200,
-      "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.gratis/",
-      "redirects": [
-        {
-          "from": "https://streamingcommunityz.here/",
-          "to": "https://streamingcommunityz.gratis/",
-          "status": 301
-        }
-      ]
+      "checked_url": "https://streamingcommunityz.gratis/",
+      "status": "blocked_or_error",
+      "http_code": 403,
+      "decision": "not_updated",
+      "suggested_url": null,
+      "redirects": []
     }
   ]
 }
