@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T12:13:57+00:00",
+  "checked_at_utc": "2026-12-24T12:22:01+00:00",
   "automatic_updates": [],
   "needs_review": [
     {
@@ -17,16 +17,6 @@
           "status": 301
         }
       ]
-    },
-    {
-      "id": "streamingcommunity",
-      "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.gratis/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
-      "suggested_url": null,
-      "redirects": []
     }
   ],
   "results": [
@@ -60,9 +50,9 @@
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
       "checked_url": "https://streamingcommunityz.gratis/",
-      "status": "blocked_or_error",
-      "http_code": 403,
-      "decision": "not_updated",
+      "status": "ok",
+      "http_code": 200,
+      "decision": "unchanged",
       "suggested_url": null,
       "redirects": []
     }
