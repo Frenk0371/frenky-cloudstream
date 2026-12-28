@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-27T11:44:11+00:00",
+  "checked_at_utc": "2026-12-28T14:08:02+00:00",
   "automatic_updates": [
     {
       "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.gratis/",
-      "new": "https://streamingcommunityz.phd/"
+      "previous": "https://streamingcommunityz.phd/",
+      "new": "https://streamingcommunityz.lighting/"
     }
   ],
   "needs_review": [
@@ -55,15 +55,15 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.gratis/",
+      "checked_url": "https://streamingcommunityz.phd/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.phd/",
+      "suggested_url": "https://streamingcommunityz.lighting/",
       "redirects": [
         {
-          "from": "https://streamingcommunityz.gratis/",
-          "to": "https://streamingcommunityz.phd/",
+          "from": "https://streamingcommunityz.phd/",
+          "to": "https://streamingcommunityz.lighting/",
           "status": 301
         }
       ]
