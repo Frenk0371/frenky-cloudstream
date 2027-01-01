@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-31T13:00:10+00:00",
+  "checked_at_utc": "2027-01-01T13:35:12+00:00",
   "automatic_updates": [
     {
       "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.services/",
-      "new": "https://streamingcommunityz.tours/"
+      "previous": "https://streamingcommunityz.tours/",
+      "new": "https://streamingcommunityz.technology/"
     }
   ],
   "needs_review": [
@@ -19,8 +19,13 @@
       "redirects": [
         {
           "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.fun/",
+          "to": "https://guardaseriex.online/",
           "status": 301
+        },
+        {
+          "from": "https://guardaseriex.online/",
+          "to": "https://serietv.guardaseriex.online/",
+          "status": 302
         }
       ]
     }
@@ -47,23 +52,28 @@
       "redirects": [
         {
           "from": "https://guardaseriex.bid/",
-          "to": "https://guardaseriex.fun/",
+          "to": "https://guardaseriex.online/",
           "status": 301
+        },
+        {
+          "from": "https://guardaseriex.online/",
+          "to": "https://serietv.guardaseriex.online/",
+          "status": 302
         }
       ]
     },
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.services/",
+      "checked_url": "https://streamingcommunityz.tours/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.tours/",
+      "suggested_url": "https://streamingcommunityz.technology/",
       "redirects": [
         {
-          "from": "https://streamingcommunityz.services/",
-          "to": "https://streamingcommunityz.tours/",
+          "from": "https://streamingcommunityz.tours/",
+          "to": "https://streamingcommunityz.technology/",
           "status": 301
         }
       ]
