@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2027-01-01T13:35:12+00:00",
+  "checked_at_utc": "2027-01-02T12:07:46+00:00",
   "automatic_updates": [
     {
       "id": "streamingcommunity",
-      "previous": "https://streamingcommunityz.tours/",
-      "new": "https://streamingcommunityz.technology/"
+      "previous": "https://streamingcommunityz.technology/",
+      "new": "https://streamingcommunityz.rentals/"
     }
   ],
   "needs_review": [
@@ -65,15 +65,15 @@
     {
       "id": "streamingcommunity",
       "name": "StreamingCommunity",
-      "checked_url": "https://streamingcommunityz.tours/",
+      "checked_url": "https://streamingcommunityz.technology/",
       "status": "ok",
       "http_code": 200,
       "decision": "auto_approved_redirect",
-      "suggested_url": "https://streamingcommunityz.technology/",
+      "suggested_url": "https://streamingcommunityz.rentals/",
       "redirects": [
         {
-          "from": "https://streamingcommunityz.tours/",
-          "to": "https://streamingcommunityz.technology/",
+          "from": "https://streamingcommunityz.technology/",
+          "to": "https://streamingcommunityz.rentals/",
           "status": 301
         }
       ]
